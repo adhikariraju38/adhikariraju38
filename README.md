@@ -80,7 +80,7 @@ Software Engineer and NLP Researcher with 3.5+ years of experience building prod
 | **MaiBERT: A Pre-training Corpus and Language Model for Low-Resourced Maithili Language** | EACL 2026 (LoResLM Workshop) | 2026 |
 | **SimAM-KD: Attention-Enhanced Knowledge Distillation for Efficient Image Classification** | TechRxiv Preprint | 2026 |
 | **The "For You" Page Problem: Explicit Content Exposure and Mental Health Concerns** | PsyArXiv Preprint | 2026 |
-| **Machine Learning Analysis of Tirhuta Lipi** | Tribhuvan University | 2023 |
+| **Machine Learning Analysis of Tirhuta Lipi** | ResearchGate | 2023 |
 
 ---
 
