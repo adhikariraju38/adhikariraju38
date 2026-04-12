@@ -146,10 +146,14 @@ Full-stack platform for buyers and sellers with ReactJS frontend and Django back
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=adhikariraju38&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adhikariraju38&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
+<a href="https://github.com/adhikariraju38">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=adhikariraju38&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub Stats" />
+</a>
+<a href="https://github.com/adhikariraju38">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=adhikariraju38&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top Languages" />
+</a>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=adhikariraju38&theme=tokyonight&hide_border=true" width="700" />
+<img src="https://streak-stats.demolab.com/?user=adhikariraju38&theme=tokyonight&hide_border=true" width="700" alt="GitHub Streak" />
 
 </div>
 
