@@ -6,6 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adhikariraju38/)
 [![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:itsmeerajuyadav@gmail.com)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-FF5722?style=flat&logo=googlechrome&logoColor=white)](https://portfolio.rajukumaryadav38.com.np)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/adhikariraju38)
 
 </div>
