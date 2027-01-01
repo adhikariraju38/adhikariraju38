@@ -204,10 +204,10 @@ PyTorch code for shrinking image classifiers by combining attention modules, kno
 <div align="center">
 
 <a href="https://github.com/adhikariraju38">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=adhikariraju38&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adhikariraju38&theme=tokyonight" height="180" alt="GitHub Stats" />
 </a>
 <a href="https://github.com/adhikariraju38">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=adhikariraju38&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adhikariraju38&theme=tokyonight" height="180" alt="Top Languages" />
 </a>
 
 <img src="https://streak-stats.demolab.com/?user=adhikariraju38&theme=tokyonight&hide_border=true" width="700" alt="GitHub Streak" />
