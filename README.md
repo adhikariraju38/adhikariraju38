@@ -18,7 +18,7 @@
 
 ### About Me
 
-Software engineer with 2+ years of professional experience, plus freelance work during university, building production web applications on both the backend and the frontend. I currently work at Autolab Technologies, building Python and FastAPI backends on Clean (Hexagonal) Architecture. At Astha AI I contributed to nine FastAPI services, owned the platform's build, release and observability layer, and built its Next.js frontend alongside one other engineer. I also do research in machine learning and NLP, including a peer-reviewed language model and training corpus for Maithili, a low-resource language.
+Software engineer with 3+ years of experience, including freelance work during university, building production web applications on both the backend and the frontend. I currently work at Autolab Technologies, building Python and FastAPI backends on Clean (Hexagonal) Architecture. At Astha AI I contributed to nine FastAPI services, owned the platform's build, release and observability layer, and built its Next.js frontend alongside one other engineer. I also do research in machine learning and NLP, including a peer-reviewed language model and training corpus for Maithili, a low-resource language.
 
 - **Backend Developer** at **Autolab Technologies**
 - Contributor to **[SAF-MCP](https://github.com/secure-agentic-framework/saf-mcp)** (OpenSSF and Linux Foundation)
