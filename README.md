@@ -158,7 +158,7 @@ Type-safe environment variables, config management, and debugging utilities for 
 </td>
 <td width="50%">
 
-**[maiBERT](https://github.com/adhikariraju38/MaiBERT)**
+**[maiBERT](https://huggingface.co/rockerritesh/maiBERT_TF)**
 BERT model and pre-training corpus for Maithili, a low-resource language, released openly on Hugging Face. Reached 87.02% accuracy on news classification, ahead of NepBERTa and HindiBERT.
 
 </td>
