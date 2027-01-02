@@ -138,28 +138,28 @@ Software engineer with 3+ years of experience, including freelance work during u
 <tr>
 <td width="50%">
 
-**[Agricultural Marketplace](https://github.com/adhikariraju38/marketplace)**
-Two-sided marketplace for agricultural buyers and sellers, handling listings, orders and accounts, with a React frontend and a Django backend.
+**[maiBERT](https://huggingface.co/rockerritesh/maiBERT_TF)**
+BERT model and pre-training corpus for Maithili, a low-resource language, released openly on Hugging Face. Reached 87.02% accuracy on news classification, ahead of NepBERTa and HindiBERT.
 
 </td>
 <td width="50%">
 
-**[mockify-ts](https://github.com/adhikariraju38/mockify-ts)**
-Lightweight TypeScript mock data factory with smart field inference for Jest, Vitest and React Testing Library, removing boilerplate from unit tests.
+**[Agricultural Marketplace](https://github.com/adhikariraju38/marketplace)**
+Two-sided marketplace for agricultural buyers and sellers, handling listings, orders and accounts, with a React frontend and a Django backend.
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-**[dev-env-toolkit](https://github.com/adhikariraju38/dot-env-toolkit)**
-Type-safe environment variables, config management, and debugging utilities for Node.js and TypeScript projects.
+**[mockify-ts](https://github.com/adhikariraju38/mockify-ts)**
+Lightweight TypeScript mock data factory with smart field inference for Jest, Vitest and React Testing Library, removing boilerplate from unit tests.
 
 </td>
 <td width="50%">
 
-**[maiBERT](https://huggingface.co/rockerritesh/maiBERT_TF)**
-BERT model and pre-training corpus for Maithili, a low-resource language, released openly on Hugging Face. Reached 87.02% accuracy on news classification, ahead of NepBERTa and HindiBERT.
+**[dev-env-toolkit](https://github.com/adhikariraju38/dot-env-toolkit)**
+Type-safe environment variables, config management, and debugging utilities for Node.js and TypeScript projects.
 
 </td>
 </tr>
